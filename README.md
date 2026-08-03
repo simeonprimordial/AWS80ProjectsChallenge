@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Completed-7%20of%2080-success" alt="7 of 80 projects completed">
-  <img src="https://img.shields.io/badge/Active%20Build-CloudDesk%20SaaS-blue" alt="CloudDesk SaaS active build">
+  <img src="https://img.shields.io/badge/Completed-8%20of%2080-success" alt="8 of 80 projects completed">
+  <img src="https://img.shields.io/badge/Latest%20Project-CloudDesk%20SaaS-blue" alt="Latest project: CloudDesk SaaS">
   <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/IaC-Terraform%20%7C%20AWS%20SAM-7B42BC" alt="Terraform and AWS SAM">
   <img src="https://img.shields.io/badge/Containers-Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
@@ -24,12 +24,12 @@ Each project is developed in its own GitHub repository and connected here as a *
 - AWS architecture and networking
 - Infrastructure as Code
 - Linux and compute administration
-- containers and application delivery
-- high availability and Auto Scaling
-- serverless systems
+- Containers and application delivery
+- High availability and Auto Scaling
+- Serverless systems
 - CI/CD and deployment automation
-- identity, security, and secret management
-- observability, reliability, and disaster recovery
+- Identity, security, and secret management
+- Observability, reliability, and disaster recovery
 
 The objective is not simply to deploy AWS services. Each project is designed around an operational or business requirement and documents the architecture, implementation choices, validation process, security considerations, troubleshooting, and lessons learned.
 
@@ -37,12 +37,12 @@ The objective is not simply to deploy AWS services. Each project is designed aro
 
 ## Progress
 
-**Completed:** 7 projects  
-**Active:** Project 8 — CloudDesk Multi-Tenant SaaS  
-**Remaining:** Projects 9–80
+**Completed:** 8 projects  
+**Next:** Project 9 — Selection and planning  
+**Remaining:** 72 projects
 
 ```text
-Progress: [#######.........................................................................] 7 / 80
+Progress: [########........................................................................] 8 / 80
 ```
 
 ---
@@ -58,7 +58,7 @@ Progress: [#######..............................................................
 | 5 | ✅ | [FinTrust NLB Docker Service](https://github.com/simeonprimordial/fintrust-nlb-docker) | Deployed a containerized Flask service behind a Network Load Balancer with automated instance replacement and scaling. | Docker, Terraform, NLB, Auto Scaling, Flask |
 | 6 | ✅ | [FinTrust Customer Portal](https://github.com/simeonprimordial/fintrust-customer-portal) | Built a production-oriented three-tier application with private compute and database layers, container delivery, load balancing, and managed secrets. | Terraform, Docker, ECR, ALB, Auto Scaling, RDS, Secrets Manager |
 | 7 | ✅ | [NovaTech Serverless Website](https://github.com/simeonprimordial/novatech-serverless-website) | Automated secure static-site delivery using a private S3 origin, CloudFront OAC, GitHub Actions, and passwordless AWS authentication through OIDC. | S3, CloudFront, OAC, IAM, GitHub Actions, OIDC |
-| 8 | 🚧 | [CloudDesk Multi-Tenant SaaS](https://github.com/simeonprimordial/clouddesk-multi-tenant-saas) | Active build exploring tenant-aware application architecture, authentication, authorization, and secure SaaS infrastructure patterns. | AWS, Go, Amazon Cognito, OIDC, SaaS architecture |
+| 8 | ✅ | [CloudDesk Multi-Tenant SaaS](https://github.com/simeonprimordial/clouddesk-multi-tenant-saas) | Built a serverless multi-tenant SaaS backend with Cognito authentication, tenant-scoped RBAC, private PostgreSQL connectivity, secure secret retrieval, automated testing, OIDC deployment, and CloudWatch observability. | AWS SAM, Lambda, API Gateway, Cognito, RDS PostgreSQL, Secrets Manager, GitHub Actions, OIDC, CloudWatch |
 
 > **Status legend:** ✅ Completed · 🚧 In progress · ⬜ Planned
 
@@ -68,23 +68,27 @@ Progress: [#######..............................................................
 
 ### Architecture
 
-- selecting services based on workload and business requirements
-- designing for availability, scalability, and failure recovery
-- separating public, application, and database responsibilities
-- documenting data flow and deployment workflows with diagrams
+- Selecting services based on workload and business requirements
+- Designing for availability, scalability, and failure recovery
+- Separating public, application, identity, and database responsibilities
+- Designing tenant-aware application and authorization boundaries
+- Documenting data flow and deployment workflows with diagrams
 
 ### Infrastructure as Code
 
-- reusable Terraform configuration
-- variables, outputs, data sources, and resource dependencies
-- repeatable infrastructure deployment and teardown
-- validation through `terraform fmt`, `terraform init`, and `terraform validate`
+- Reusable Terraform configuration
+- Serverless Infrastructure as Code with AWS SAM and CloudFormation
+- Variables, parameters, outputs, data sources, and resource dependencies
+- Repeatable infrastructure deployment and teardown
+- Infrastructure validation before deployment
 
 ### Security
 
-- least-privilege IAM roles and policies
-- private S3 origins through CloudFront Origin Access Control
-- private application and database networking
+- Least-privilege IAM roles and policies
+- Private S3 origins through CloudFront Origin Access Control
+- Private application and database networking
+- API Gateway JWT authorization with Amazon Cognito
+- Tenant-scoped role-based access control
 - GitHub OIDC instead of long-lived AWS access keys
 - AWS Secrets Manager for application and database credentials
 
@@ -93,9 +97,11 @@ Progress: [#######..............................................................
 - Docker image build and deployment
 - Amazon ECR integration
 - GitHub Actions CI/CD
-- load-balancer health checks
+- Automated linting, tests, coverage checks, and infrastructure validation
+- Load-balancer health checks
 - Auto Scaling and unhealthy-instance replacement
-- troubleshooting documentation and architecture decision records
+- Structured CloudWatch logging, alarms, SNS notifications, and dashboards
+- Troubleshooting documentation and architecture decision records
 
 ---
 
@@ -158,14 +164,14 @@ git submodule update --remote --recursive
 
 As the challenge progresses, each substantial project aims to include:
 
-- a clear business problem and solution overview
-- architecture and deployment diagrams
-- repository structure and deployment instructions
-- security and cost considerations
-- validation evidence
-- architecture decision records
-- troubleshooting notes
-- lessons learned and future improvements
+- A clear business problem and solution overview
+- Architecture, deployment, and request-flow diagrams
+- Repository structure and deployment instructions
+- Security, performance, and cost considerations
+- Validation evidence
+- Architecture decision records
+- Monitoring and troubleshooting guidance
+- Lessons learned and future improvements
 
 Projects may differ in depth depending on their scope, but the standard becomes more rigorous as the portfolio advances.
 
@@ -173,17 +179,17 @@ Projects may differ in depth depending on their scope, but the standard becomes 
 
 ## Current Focus
 
-Project 8, **CloudDesk**, is the next stage of the roadmap. It moves beyond individual infrastructure components into a multi-tenant SaaS system where identity, tenant isolation, authorization, application design, and cloud infrastructure must work together.
+Project 8, **CloudDesk**, is complete. It marks the portfolio’s transition from isolated infrastructure components into a complete serverless backend where identity, tenant isolation, authorization, relational persistence, private networking, CI/CD, testing, and observability work together.
 
-Upcoming portfolio areas include:
+The next step is selecting and planning Project 9 while continuing into broader portfolio areas such as:
 
-- observability with CloudWatch, Prometheus, and Grafana
-- configuration management and automation
+- Observability with CloudWatch, Prometheus, and Grafana
+- Configuration management and automation
 - ECS and Kubernetes workloads
-- secure multi-environment CI/CD
-- event-driven and data-processing systems
-- backup, disaster recovery, and cross-region architectures
-- cloud security and compliance controls
+- Secure multi-environment CI/CD
+- Event-driven and data-processing systems
+- Backup, disaster recovery, and cross-region architectures
+- Cloud security and compliance controls
 
 ---
 
