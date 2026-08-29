@@ -22,3 +22,9 @@
 [submodule "clouddesk-multi-tenant-saas"]
 	path = clouddesk-multi-tenant-saas
 	url = https://github.com/simeonprimordial/clouddesk-multi-tenant-saas.git
+[submodule "opschecklist-amplify-pwa"]
+	path = opschecklist-amplify-pwa
+	url = https://github.com/simeonprimordial/opschecklist-amplify-pwa.git
+[submodule "jamstack-multi-env-amplify"]
+	path = jamstack-multi-env-amplify
+	url = https://github.com/simeonprimordial/jamstack-multi-env-amplify.git

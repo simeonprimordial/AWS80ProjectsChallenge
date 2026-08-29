@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Completed-8%20of%2080-success" alt="8 of 80 projects completed">
-  <img src="https://img.shields.io/badge/Latest%20Project-CloudDesk%20SaaS-blue" alt="Latest project: CloudDesk SaaS">
+  <img src="https://img.shields.io/badge/Completed-10%20of%2080-success" alt="10 of 80 projects completed">
+  <img src="https://img.shields.io/badge/Latest%20Project-Multi--Environment%20Jamstack-blue" alt="Latest project: Multi-Environment Jamstack Delivery Platform">
   <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?logo=amazonaws&logoColor=white" alt="AWS">
   <img src="https://img.shields.io/badge/IaC-Terraform%20%7C%20AWS%20SAM-7B42BC" alt="Terraform and AWS SAM">
   <img src="https://img.shields.io/badge/Containers-Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
@@ -30,6 +30,7 @@ Each project is developed in its own GitHub repository and connected here as a *
 - CI/CD and deployment automation
 - Identity, security, and secret management
 - Observability, reliability, and disaster recovery
+- Multi-environment release management
 
 The objective is not simply to deploy AWS services. Each project is designed around an operational or business requirement and documents the architecture, implementation choices, validation process, security considerations, troubleshooting, and lessons learned.
 
@@ -37,12 +38,12 @@ The objective is not simply to deploy AWS services. Each project is designed aro
 
 ## Progress
 
-**Completed:** 8 projects  
-**Next:** Project 9 — Selection and planning  
-**Remaining:** 72 projects
+**Completed:** 10 projects  
+**Next:** Project 11  
+**Remaining:** 70 projects
 
 ```text
-Progress: [########........................................................................] 8 / 80
+Progress: [##########......................................................................] 10 / 80
 ```
 
 ---
@@ -59,6 +60,8 @@ Progress: [########.............................................................
 | 6 | ✅ | [FinTrust Customer Portal](https://github.com/simeonprimordial/fintrust-customer-portal) | Built a production-oriented three-tier application with private compute and database layers, container delivery, load balancing, and managed secrets. | Terraform, Docker, ECR, ALB, Auto Scaling, RDS, Secrets Manager |
 | 7 | ✅ | [NovaTech Serverless Website](https://github.com/simeonprimordial/novatech-serverless-website) | Automated secure static-site delivery using a private S3 origin, CloudFront OAC, GitHub Actions, and passwordless AWS authentication through OIDC. | S3, CloudFront, OAC, IAM, GitHub Actions, OIDC |
 | 8 | ✅ | [CloudDesk Multi-Tenant SaaS](https://github.com/simeonprimordial/clouddesk-multi-tenant-saas) | Built a serverless multi-tenant SaaS backend with Cognito authentication, tenant-scoped RBAC, private PostgreSQL connectivity, secure secret retrieval, automated testing, OIDC deployment, and CloudWatch observability. | AWS SAM, Lambda, API Gateway, Cognito, RDS PostgreSQL, Secrets Manager, GitHub Actions, OIDC, CloudWatch |
+| 9 | ✅ | [OpsChecklist PWA Delivery](https://github.com/simeonprimordial/opschecklist-amplify-pwa) | Built and deployed a lightweight operational checklist PWA with offline support, browser persistence, release versioning, rollback validation, and GitHub-connected AWS Amplify CI/CD. | React, Vite, PWA, Service Worker, localStorage, AWS Amplify, GitHub |
+| 10 | ✅ | [Multi-Environment Jamstack Delivery Platform](https://github.com/simeonprimordial/jamstack-multi-env-amplify) | Implemented controlled frontend delivery across Preview, Staging, and Production with branch-based environments, Pull Request previews, environment-specific configuration, and promotion workflow. | AWS Amplify, GitHub, Vite, JavaScript, CI/CD |
 
 > **Status legend:** ✅ Completed · 🚧 In progress · ⬜ Planned
 
@@ -72,6 +75,7 @@ Progress: [########.............................................................
 - Designing for availability, scalability, and failure recovery
 - Separating public, application, identity, and database responsibilities
 - Designing tenant-aware application and authorization boundaries
+- Designing controlled release environments
 - Documenting data flow and deployment workflows with diagrams
 
 ### Infrastructure as Code
@@ -97,6 +101,9 @@ Progress: [########.............................................................
 - Docker image build and deployment
 - Amazon ECR integration
 - GitHub Actions CI/CD
+- GitHub-connected AWS Amplify deployments
+- Pull Request preview environments
+- Staging and Production separation
 - Automated linting, tests, coverage checks, and infrastructure validation
 - Load-balancer health checks
 - Auto Scaling and unhealthy-instance replacement
@@ -119,6 +126,8 @@ AWS80ProjectsChallenge/
 ├── fintrust-customer-portal/
 ├── novatech-serverless-website/
 ├── clouddesk-multi-tenant-saas/
+├── opschecklist-amplify-pwa/
+├── jamstack-multi-env-amplify/
 ├── .gitmodules
 ├── LICENSE
 └── README.md
@@ -179,9 +188,11 @@ Projects may differ in depth depending on their scope, but the standard becomes 
 
 ## Current Focus
 
-Project 8, **CloudDesk**, is complete. It marks the portfolio’s transition from isolated infrastructure components into a complete serverless backend where identity, tenant isolation, authorization, relational persistence, private networking, CI/CD, testing, and observability work together.
+Project 10, **Multi-Environment Jamstack Delivery Platform**, is complete. It extends the portfolio's frontend deployment work from a simple GitHub-to-Amplify production flow into controlled **Preview → Staging → Production** delivery with environment isolation and promotion rules.
 
-The next step is selecting and planning Project 9 while continuing into broader portfolio areas such as:
+Project 11 is now the next stage of the roadmap.
+
+Broader portfolio areas include:
 
 - Observability with CloudWatch, Prometheus, and Grafana
 - Configuration management and automation
