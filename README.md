@@ -39,7 +39,7 @@ The objective is not simply to deploy AWS services. Each project is designed aro
 ## Progress
 
 **Completed:** 10 projects  
-**Next:** Project 11  
+**In progress:** Project 11 — Managed Container Delivery  
 **Remaining:** 70 projects
 
 ```text
@@ -62,6 +62,7 @@ Progress: [##########...........................................................
 | 8 | ✅ | [CloudDesk Multi-Tenant SaaS](https://github.com/simeonprimordial/clouddesk-multi-tenant-saas) | Built a serverless multi-tenant SaaS backend with Cognito authentication, tenant-scoped RBAC, private PostgreSQL connectivity, secure secret retrieval, automated testing, OIDC deployment, and CloudWatch observability. | AWS SAM, Lambda, API Gateway, Cognito, RDS PostgreSQL, Secrets Manager, GitHub Actions, OIDC, CloudWatch |
 | 9 | ✅ | [OpsChecklist PWA Delivery](https://github.com/simeonprimordial/opschecklist-amplify-pwa) | Built and deployed a lightweight operational checklist PWA with offline support, browser persistence, release versioning, rollback validation, and GitHub-connected AWS Amplify CI/CD. | React, Vite, PWA, Service Worker, localStorage, AWS Amplify, GitHub |
 | 10 | ✅ | [Multi-Environment Jamstack Delivery Platform](https://github.com/simeonprimordial/jamstack-multi-env-amplify) | Implemented controlled frontend delivery across Preview, Staging, and Production with branch-based environments, Pull Request previews, environment-specific configuration, and promotion workflow. | AWS Amplify, GitHub, Vite, JavaScript, CI/CD |
+| 11 | 🚧 | [Managed Container Delivery](https://github.com/simeonprimordial/managed-container-delivery) | Started locally. Work is underway on managed container delivery and has not yet been pushed to the project repository. | Containers, AWS |
 
 > **Status legend:** ✅ Completed · 🚧 In progress · ⬜ Planned
 
@@ -190,7 +191,7 @@ Projects may differ in depth depending on their scope, but the standard becomes 
 
 Project 10, **Multi-Environment Jamstack Delivery Platform**, is complete. It extends the portfolio's frontend deployment work from a simple GitHub-to-Amplify production flow into controlled **Preview → Staging → Production** delivery with environment isolation and promotion rules.
 
-Project 11 is now the next stage of the roadmap.
+Project 11, **Managed Container Delivery** ([managed-container-delivery](https://github.com/simeonprimordial/managed-container-delivery)), is in progress. Work has started locally and has not yet been pushed to GitHub.
 
 Broader portfolio areas include:
 
